@@ -1,4 +1,4 @@
-const config={natal:true,fim:'2027-01-01T00:00:00-03:00',preco:69.90,bonus:'O Segredo da Calcinha no Chão',checkout:'https://pay.hotmart.com/T108814672D',regular:'https://pay.hotmart.com/T108814672D',pixel:'',ga:''};
+const config={natal:true,fim:'2026-12-26T00:00:00-03:00',preco:69.90,bonus:'O Segredo da Calcinha no Chão',checkout:'https://pay.hotmart.com/T108814672D',regular:'https://pay.hotmart.com/T108814672D',pixel:'',ga:''};
 const q=s=>document.querySelector(s);
 function render(){
  const active=config.natal&&Date.now()<Date.parse(config.fim);
