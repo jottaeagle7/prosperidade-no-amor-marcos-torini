@@ -3,13 +3,13 @@ const q=s=>document.querySelector(s);
 function render(){
  const active=config.natal&&Date.now()<Date.parse(config.fim);
  document.body.classList.toggle('active',active);
- q('#tag').textContent=active?'Especial de Natal':'Edição digital';
+ q('#tag').textContent=active?'Especial de Natal':'Guia digital';
  q('#title').textContent=active?'Compre 1 e leve 2':'O Segredo da Prosperidade no Amor';
  q('.gift h3').textContent=config.bonus;
  q('#prazo').textContent='Bônus disponível até '+new Date(Date.parse(config.fim)-1000).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'})+'.';
  q('#price').textContent=config.preco.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
  q('.payment').hidden=!active;
- q('#buy').textContent=active?'Quero os dois e-books →':'Comprar na Hotmart →';
+ q('#buy').textContent=active?'Quero os dois guias →':'Comprar na Hotmart →';
  const u=new URL(active?config.checkout:config.regular);
  for(const [k,v] of new URLSearchParams(location.search))if(/^utm_/i.test(k))u.searchParams.set(k,v);
  document.querySelectorAll('[data-buy]').forEach(a=>a.href=u.href);

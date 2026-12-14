@@ -22,3 +22,6 @@
 a:focus-visible{outline:3px solid #965221;outline-offset:4px}
 @media(max-width:950px){#oferta{grid-template-columns:1fr;gap:24px;width:min(94%,590px);margin:32px auto;background:linear-gradient(#f6e4c7,#fffcf7 35%)}#oferta>.book{width:135px}#oferta>div{text-align:center}.gift{padding:14px}.strip span{font-size:23px}}
 @media(max-width:620px){#oferta{padding:24px 16px}#oferta p strong{font-size:17px}#buy{font-size:16px;padding:16px 6px}.fixed.show{bottom:max(12px,env(safe-area-inset-bottom));z-index:4}.outline{white-space:nowrap}.brand{font-size:19px}.strip{padding:20px 10px}summary{padding-right:24px;position:relative}summary:after{position:absolute;right:0;top:0}}
+
+.art .book{clip-path:inset(2.1% 0 10.5%);bottom:-10%}
+@media(max-width:620px){.brand{font-size:18px;line-height:1.05;max-width:144px}.brand img{flex-shrink:0}.outline{padding:10px 9px}}
